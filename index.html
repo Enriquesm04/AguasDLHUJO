@@ -5,56 +5,89 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>D'LHUJO | Aguas Tradicionales</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
     <style>
-        .bg-verde-dlhujo { background-color: #98C444; }
-        .text-verde-dlhujo { color: #98C444; }
+        body { font-family: 'Montserrat', sans-serif; }
+        .bg-dlhujo { background-color: #98C444; }
+        .text-dlhujo { color: #98C444; }
+        .btn-whatsapp { background-color: #25D366; transition: all 0.3s; }
+        .btn-whatsapp:hover { background-color: #128C7E; transform: scale(1.05); }
+        .glass-card { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
     </style>
 </head>
-<body class="bg-gray-50 font-sans">
-    <nav class="bg-white shadow-sm py-4 px-6 sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto flex justify-between items-center">
-            <span class="text-2xl font-bold text-verde-dlhujo">D'LHUJO ®</span>
-            <a href="https://wa.me/527861314668" class="bg-green-600 text-white px-4 py-2 rounded-full text-sm font-bold">Contactar</a>
+<body class="bg-gray-100">
+
+    <!-- HERO SECTION CON LOGO -->
+    <header class="bg-dlhujo py-12 px-6 text-center shadow-inner relative overflow-hidden">
+        <!-- Decoración de fondo -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none flex justify-around items-center text-8xl">
+            <span>🍋</span><span>🌺</span><span>🥛</span><span>🍋</span>
         </div>
-    </nav>
+        
+        <div class="max-w-4xl mx-auto relative z-10">
+            <img src="logo.png" alt="D'LHUJO Logo" class="mx-auto w-64 md:w-80 drop-shadow-2xl mb-6 hover:scale-105 transition-transform">
+            <h1 class="text-white text-2xl md:text-4xl font-black italic tracking-tighter uppercase drop-shadow-md">
+                El Lujo de lo Natural
+            </h1>
+            <p class="text-black font-bold mt-2 opacity-70">Hecho con orgullo en Ciudad Hidalgo, Michoacán</p>
+        </div>
+    </header>
 
-    <header class="bg-verde-dlhujo py-20 px-6 text-center text-white">
-        <h1 class="text-5xl md:text-7xl font-extrabold mb-4 drop-shadow-md">D'LHUJO</h1>
-        <p class="text-xl md:text-2xl font-light italic text-black opacity-80">"El lujo de lo natural, hecho en Ciudad Hidalgo"</p>
-    </section>
+    <!-- CUERPO DE LA PÁGINA -->
+    <main class="max-w-6xl mx-auto px-6 -mt-10 pb-20">
+        
+        <!-- SECCIÓN SABORES -->
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <!-- Jamaica -->
+            <div class="glass-card rounded-3xl shadow-2xl overflow-hidden group">
+                <div class="h-40 bg-red-700 flex items-center justify-center text-7xl group-hover:scale-110 transition-transform">🌺</div>
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-black text-gray-800 uppercase italic">Jamaica</h3>
+                    <p class="text-red-700 font-bold mb-4">100% Flor Natural</p>
+                    <p class="text-gray-600 text-sm">Sabor intenso y tradicional. Sin colorantes artificiales, solo el alma de la flor.</p>
+                </div>
+            </div>
 
-    <main class="max-w-6xl mx-auto py-16 px-6">
-        <div class="grid md:grid-cols-3 gap-12">
-            <div class="bg-white p-8 rounded-3xl shadow-lg border-t-8 border-red-600 text-center">
-                <div class="text-6xl mb-4">🌺</div>
-                <h3 class="text-2xl font-bold mb-2">Jamaica</h3>
-                <p class="text-gray-600">Flor de Jamaica 100% natural. Sin colorantes, solo tradición.</p>
+            <!-- Limón + Chía -->
+            <div class="glass-card rounded-3xl shadow-2xl overflow-hidden border-4 border-lime-400 group">
+                <div class="h-40 bg-lime-400 flex items-center justify-center text-7xl group-hover:scale-110 transition-transform">🍋</div>
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-black text-gray-800 uppercase italic">Limón + Chía</h3>
+                    <p class="text-green-700 font-bold mb-4">Refrescante y Nutritivo</p>
+                    <p class="text-gray-600 text-sm">Cítricos frescos de la región combinados con el poder de la semilla de chía.</p>
+                </div>
             </div>
-            <div class="bg-white p-8 rounded-3xl shadow-lg border-t-8 border-green-500 text-center scale-110">
-                <div class="text-6xl mb-4">🍋</div>
-                <h3 class="text-2xl font-bold mb-2">Limón + Chía</h3>
-                <p class="text-gray-600">Refrescante jugo de limón natural con semillas de chía nutritiva.</p>
+
+            <!-- Horchata -->
+            <div class="glass-card rounded-3xl shadow-2xl overflow-hidden group">
+                <div class="h-40 bg-orange-100 flex items-center justify-center text-7xl group-hover:scale-110 transition-transform">🥛</div>
+                <div class="p-8 text-center">
+                    <h3 class="text-2xl font-black text-gray-800 uppercase italic">Horchata</h3>
+                    <p class="text-orange-700 font-bold mb-4">Receta Especial</p>
+                    <p class="text-gray-600 text-sm">Arroz seleccionado, canela real y un toque cremoso de leche evaporada.</p>
+                </div>
             </div>
-            <div class="bg-white p-8 rounded-3xl shadow-lg border-t-8 border-orange-200 text-center">
-                <div class="text-6xl mb-4">🥛</div>
-                <h3 class="text-2xl font-bold mb-2">Horchata</h3>
-                <p class="text-gray-600">Receta artesanal con arroz, canela y el toque cremoso de la casa.</p>
-            </div>
+
         </div>
 
-        <div class="mt-20 bg-white border-4 border-dashed border-verde-dlhujo p-10 rounded-3xl text-center">
-            <h2 class="text-3xl font-bold mb-4 italic">¿Dueño de una Taquería?</h2>
-            <p class="text-lg text-gray-700 mb-8">Estamos en fase de prueba piloto en Ciudad Hidalgo. Mejora la experiencia de tus clientes con agua artesanal de verdad.</p>
-            <a href="https://wa.me/527861314668?text=Hola,%20me%20interesa%20probar%20D'LHUJO%20en%20mi%20negocio" 
-               class="bg-green-600 text-white text-xl font-bold py-5 px-12 rounded-full shadow-xl hover:bg-green-700 transition-all inline-block">
-                SOLICITAR PRUEBA PILOTO
+        <!-- SECCIÓN COMERCIAL -->
+        <div class="mt-16 bg-white rounded-3xl shadow-xl p-10 text-center border-2 border-dlhujo">
+            <h2 class="text-3xl font-black mb-4 italic uppercase">¿Socio Comercial?</h2>
+            <p class="text-gray-700 text-lg mb-8 max-w-2xl mx-auto">
+                Inicia tu prueba piloto con nosotros. Surtimos taquerías, restaurantes y eventos en <strong>Ciudad Hidalgo</strong> con precios competitivos de mayoreo.
+            </p>
+            <a href="https://wa.me/527861314668?text=Hola%20D'LHUJO,%20me%20interesa%20una%20cotización%20para%20negocio." 
+               class="btn-whatsapp text-white text-xl font-black py-5 px-10 rounded-full shadow-2xl inline-flex items-center gap-3">
+               SOLICITAR PRECIOS MAYOREO
             </a>
         </div>
     </main>
 
-    <footer class="bg-gray-100 py-12 px-6 text-center text-gray-500">
-        <p class="font-bold">Ciudad Hidalgo, Michoacán • Marca Registrada</p>
-        <p class="text-sm mt-2">D'LHUJO ® 2026. Recíclame.</p>
+    <footer class="py-12 bg-gray-200 text-center">
+        <p class="text-gray-600 font-bold italic uppercase tracking-widest">D'LHUJO ® - Siempre Fresco</p>
+        <p class="text-gray-500 text-xs mt-2">Marca Registrada • Ciudad Hidalgo, Michoacán • Recíclame</p>
     </footer>
+
 </body>
 </html>
